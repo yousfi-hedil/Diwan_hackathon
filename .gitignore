@@ -1,0 +1,23 @@
+# secrets
+.env
+backend/.env
+*.env.local
+
+# python
+__pycache__/
+*.pyc
+backend/venv/
+.pytest_cache/
+
+# local data cache / generated files
+backend/data/cache/
+backend/data/exports/
+backend/data/reports/
+backend/data/*.db
+!backend/data/diwana.db
+backend/data/.session_secret
+backend/venv/pyvenv.cfg.bak
+
+# node
+node_modules/
+frontend/dist/
